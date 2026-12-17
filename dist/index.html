@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Scan food barcodes, look up additives and E-numbers, and check products against your dietary preferences. Track meals with optional AI calorie estimates.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Ingred — Food Additive Scanner, E‑Numbers &amp; Calorie Tracker</title>
+  <link rel="canonical" href="https://ingred-app.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ingred">
+  <meta property="og:title" content="Ingred — Food Additive Scanner &amp; Calorie Tracker">
+  <meta property="og:description" content="Scan barcodes, understand E-numbers, and see what to check on a food label for your diet.">
+  <meta property="og:url" content="https://ingred-app.com/">
+  <meta property="og:image" content="https://ingred-app.com/assets/ingred-share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ingred food additive scanner, with barcode results and E-number details.">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Ingred",
+      "url": "https://ingred-app.com/"
+    }
+  </script>
+  <link rel="icon" href="assets/ingred-icon.png" type="image/png" sizes="160x160">
+  <link rel="apple-touch-icon" href="assets/ingred-icon.png">
+  <script>
+    document.documentElement.dataset.loading = '';
+    document.addEventListener('DOMContentLoaded', () => {
+      delete document.documentElement.dataset.loading;
+    }, { once: true });
+  </script>
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/motion.js" defer></script>
+  <script src="assets/additive-library.js" defer></script>
+</head>
+<body class="ingred">
+  <div class="page-loader" aria-hidden="true">
+    <img src="assets/ingred-icon.png" width="64" height="64" alt="">
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="top wrap">
+    <a class="brand" href="./" aria-label="Ingred home">
+      <img src="assets/ingred-icon.png" width="64" height="64" alt="">
+      <span><strong>Ingred</strong><small>Food Additive Scanner</small></span>
+    </a>
+    <nav aria-label="Main">
+      <a href="#story">Story</a>
+      <a href="#library">Additive Library</a>
+      <a href="#privacy">Privacy</a>
+      <details class="apps-menu">
+        <summary>Explore more apps</summary>
+        <ul class="app-options" role="list">
+          <li><a href="https://talas-balkanmusic.eu/">Talas Balkan Radio</a></li>
+        </ul>
+      </details>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-layout wrap">
+        <div class="hero-copy">
+          <h1 id="hero-title">What’s really<br>in your <em>food?</em></h1>
+          <ul class="features">
+            <li><span>Scan a barcode to see <strong class="ingred-highlight">what each additive does</strong></span></li>
+            <li><span>Search by name or E-number in the <a class="ingred-highlight" href="#library">free Additive Library</a></span></li>
+            <li><span>Read <strong class="ingred-highlight">additive safety notes</strong> and see how strong the evidence is</span></li>
+            <li><span>Get <a class="ingred-highlight" href="#dietary-guidance">guidance for your diet</a> when you scan</span></li>
+            <li><span>Compare two products <strong class="ingred-highlight">side by side</strong> before you buy</span></li>
+            <li><span>Estimate portions and calories with an <a class="ingred-highlight" href="#meal-scan">AI meal scan</a></span></li>
+            <li><span>Log meals and track <strong class="ingred-highlight">calories, protein, carbs, and fat</strong></span></li>
+            <li>No account, no ads, no tracking</li>
+          </ul>
+          <div class="stores" id="download" aria-label="Download Ingred">
+            <a class="store" href="https://apps.apple.com/app/apple-store/id6843603847?pt=126501565&amp;ct=ingred-enumbers-website&amp;mt=8"><small>Download on the</small>App Store</a>
+            <a class="store" href="https://play.google.com/store/apps/details?id=com.natasam.ingred&amp;utm_source=website&amp;utm_medium=owned&amp;utm_campaign=ingred_barcode_demo"><small>Get it on</small>Google Play</a>
+          </div>
+          <p class="store-note">Your first 3 product checks are free.</p>
+        </div>
+        <div class="screens" aria-label="Ingred app screenshots" role="group">
+          <figure class="phone phone-back">
+            <img src="assets/ingred-additive.webp" width="750" height="1626" alt="Ingred’s E621 detail screen with a plain-language explanation of monosodium glutamate and its use.">
+          </figure>
+          <figure class="phone phone-front">
+            <img src="assets/ingred-product.webp" width="750" height="1626" alt="Ingred product screen showing a barcode match, the ingredients it found, and a nutrition summary for paprika chips." fetchpriority="high">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap" id="story" aria-labelledby="story-title">
+      <div class="band-grid">
+        <h2 id="story-title">Know what you’re putting in your body</h2>
+        <div class="details">
+          <p>Ingred is for anyone who cares what goes into their food, from the ingredients on a grocery label to what’s on their plate.</p>
+          <ul class="ingred-benefits" role="list">
+            <li><strong>Read labels with confidence.</strong> See why an additive is used, what the evidence says about its safety, and when it may be worth a closer look.</li>
+            <li><strong>Compare before you buy.</strong> Put two products side by side and decide which ingredients work for you.</li>
+            <li><strong>Keep ingredients and meals together.</strong> Check labels at the store and log food at home, all in one app.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap" id="dietary-guidance" aria-labelledby="dietary-title">
+      <div class="band-grid">
+        <h2 id="dietary-title">Food guidance for your diet</h2>
+        <div class="details">
+          <p>Set your dietary preferences in Ingred to see what’s worth a closer look when you scan a product. Check for possible sources of gluten or lactose, spot signs that a product may be high in carbs, or see how much protein it contains.</p>
+          <p>Ingred also explains when an additive may warrant extra care for children, during pregnancy, or when watching blood sugar. For allergies or strict dietary restrictions, always check the ingredient list and allergen information on the package.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap" id="library" aria-labelledby="library-title">
+      <div class="band-grid additive-library-band">
+        <div class="details">
+          <h2 id="library-title">Additive Library</h2>
+          <p>Found an E-number on a food label? Look up the code or name to learn what the additive is used for, from preserving food to adding color or changing texture.</p>
+          <p><a class="text-link" href="/e-numbers/">Browse the E-number guides</a></p>
+          <p lang="de"><a class="text-link" href="/de/e-nummern/">E-Nummern auf Deutsch nachschlagen</a></p>
+          <p>The <strong>complete Ingred Additive Library</strong> is available to search and browse for free in the app.</p>
+          <a class="text-link" href="#download">Get Ingred for the full library</a>
+        </div>
+        <div class="additive-panel">
+          <div class="additive-search" role="search" hidden>
+            <label for="additive-query">Find an additive in this sample</label>
+            <input id="additive-query" type="search" placeholder="Try E330 or citric acid" autocomplete="off" spellcheck="false" aria-controls="additive-results">
+          </div>
+          <p class="additive-status" role="status">8 sample additives</p>
+          <ul class="additive-list" id="additive-results" role="list">
+            <li>
+              <details>
+                <summary><span class="additive-code">E160c</span><span class="additive-title"><strong>Paprika extract</strong><small>Color</small></span></summary>
+                <p>A color made from paprika that gives foods a reddish-orange hue.</p>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary><span class="additive-code">E202</span><span class="additive-title"><strong>Potassium sorbate</strong><small>Preservative</small></span></summary>
+                <p>Helps food keep longer by slowing the growth of molds and yeasts.</p>
+              </details>
+            </li>
+            <li data-aliases="vitamin c">
+              <details>
+                <summary><span class="additive-code">E300</span><span class="additive-title"><strong>Ascorbic acid</strong><small>Antioxidant</small></span></summary>
+                <p>Also known as vitamin C. It helps slow changes caused by exposure to oxygen.</p>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary><span class="additive-code">E322</span><span class="additive-title"><strong>Lecithins</strong><small>Emulsifier</small></span></summary>
+                <p>Help ingredients such as oil and water stay mixed. <a class="text-link" href="/e-numbers/e322/">Read the E322 guide</a></p>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary><span class="additive-code">E330</span><span class="additive-title"><strong>Citric acid</strong><small>Acidity regulator</small></span></summary>
+                <p>Helps control acidity in foods and drinks and can give them a tart taste. <a class="text-link" href="/e-numbers/e330/">Read the E330 guide</a></p>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary><span class="additive-code">E415</span><span class="additive-title"><strong>Xanthan gum</strong><small>Thickener</small></span></summary>
+                <p>Helps thicken and stabilize foods such as sauces and dressings.</p>
+              </details>
+            </li>
+            <li>
+              <details>
+                <summary><span class="additive-code">E440</span><span class="additive-title"><strong>Pectins</strong><small>Gelling agent</small></span></summary>
+                <p>Help foods such as jams set and hold their texture.</p>
+              </details>
+            </li>
+            <li data-aliases="msg">
+              <details>
+                <summary><span class="additive-code">E621</span><span class="additive-title"><strong>Monosodium glutamate</strong><small>Flavor enhancer</small></span></summary>
+                <p>Also known as MSG. It brings out savory, umami flavors. <a class="text-link" href="/e-numbers/e621/">Read the E621 guide</a></p>
+              </details>
+            </li>
+          </ul>
+          <p class="additive-source"><a class="text-link" href="https://www.food.gov.uk/business-guidance/approved-additives-and-e-numbers">E-number reference</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap" id="meal-scan" aria-labelledby="meals-title">
+      <div class="band-grid meal-band">
+        <div class="details">
+          <h2 id="meals-title">Scan meals with <em class="ingred-highlight">AI</em></h2>
+          <p>Take a photo of your plate for an optional <strong>item-by-item estimate of portions and calories</strong>. Ingred can ask a follow-up when it needs more detail.</p>
+          <p>Fine-tune the portion sizes before saving the meal to your daily log. You can also describe what you ate in words.</p>
+        </div>
+        <figure class="meal-screen">
+          <img src="assets/ingred-meal.webp" width="540" height="1170" loading="lazy" alt="Ingred meal screen showing a calorie estimate and controls to adjust individual portions before logging the meal.">
+        </figure>
+      </div>
+    </section>
+
+    <section class="band wrap" id="privacy" aria-labelledby="privacy-title">
+      <div class="band-grid">
+        <h2 id="privacy-title">Your data in Ingred</h2>
+        <div class="details">
+          <p><strong>What stays on your device.</strong> Your saved history, favorites, and meal log are stored on your phone.</p>
+          <p><strong>What you can turn on.</strong> Camera access enables scanning. Optional access to Apple Health or Health Connect is read-only.</p>
+          <p><strong>What goes online.</strong> Product searches query public food databases. If you choose an AI feature, the relevant meal photo or product details go to Google Gemini.</p>
+          <a class="text-link" href="/privacy/">Read the privacy policy</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>Ingred</span>
+    <nav aria-label="Footer">
+      <a href="#download">Get Ingred</a>
+      <a href="mailto:greencodeinnovations@gmail.com">Support</a>
+      <a href="https://talas-balkanmusic.eu/">Talas Balkan Radio</a>
+    </nav>
+  </footer>
+</body>
+</html>
