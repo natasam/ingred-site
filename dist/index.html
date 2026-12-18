@@ -20,9 +20,17 @@
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "name": "Ingred",
-      "url": "https://ingred-app.com/"
+      "@graph": [
+        {"@type": "WebSite", "name": "Ingred", "url": "https://ingred-app.com/"},
+        {"@type": "MobileApplication", "name": "Ingred", "alternateName": "Ingred: Additive Scanner",
+         "applicationCategory": "HealthApplication", "operatingSystem": "iOS, Android",
+         "url": "https://ingred-app.com/", "image": "https://ingred-app.com/assets/ingred-icon.png",
+         "description": "Food additive scanner. Scan a barcode or search an E-number to see what each additive does, how Ingred rates it and who should take care, with calories per portion.",
+         "inLanguage": ["en", "de", "fr", "es", "it", "hr", "bs", "sr", "ar"],
+         "sameAs": ["https://apps.apple.com/app/id6843603847", "https://play.google.com/store/apps/details?id=com.natasam.ingred"],
+         "author": {"@type": "Person", "name": "Natasha Misic"},
+         "offers": {"@type": "Offer", "price": "4.99", "priceCurrency": "EUR", "description": "Free download; a one-time in-app purchase unlocks the app. No subscription."}}
+      ]
     }
   </script>
   <link rel="icon" href="assets/ingred-icon.png" type="image/png" sizes="160x160">
@@ -69,7 +77,7 @@
           <h1 id="hero-title">What’s really<br>in your <em>food?</em></h1>
           <ul class="features">
             <li><span>Scan a barcode to see <strong class="ingred-highlight">what each additive does</strong></span></li>
-            <li><span>Search by name or E-number in the <a class="ingred-highlight" href="#library">free Additive Library</a></span></li>
+            <li><span>Search by name or E-number in the <a class="ingred-highlight" href="#library">Additive Library</a></span></li>
             <li><span>Read <strong class="ingred-highlight">additive safety notes</strong> and see how strong the evidence is</span></li>
             <li><span>Get <a class="ingred-highlight" href="#dietary-guidance">guidance for your diet</a> when you scan</span></li>
             <li><span>Compare two products <strong class="ingred-highlight">side by side</strong> before you buy</span></li>
@@ -81,7 +89,7 @@
             <a class="store" href="https://apps.apple.com/app/apple-store/id6843603847?pt=126501565&amp;ct=ingred-enumbers-website&amp;mt=8"><small>Download on the</small>App Store</a>
             <a class="store" href="https://play.google.com/store/apps/details?id=com.natasam.ingred&amp;utm_source=website&amp;utm_medium=owned&amp;utm_campaign=ingred_barcode_demo"><small>Get it on</small>Google Play</a>
           </div>
-          <p class="store-note">Your first 3 product checks are free.</p>
+          <p class="store-note">Free to download. One purchase unlocks the whole app, with no subscription.</p>
         </div>
         <div class="screens" aria-label="Ingred app screenshots" role="group">
           <figure class="phone phone-back">
@@ -125,7 +133,7 @@
           <p>Found an E-number on a food label? Look up the code or name to learn what the additive is used for, from preserving food to adding color or changing texture.</p>
           <p><a class="text-link" href="/e-numbers/">Browse the E-number guides</a></p>
           <p lang="de"><a class="text-link" href="/de/e-nummern/">E-Nummern auf Deutsch nachschlagen</a></p>
-          <p>The <strong>complete Ingred Additive Library</strong> is available to search and browse for free in the app.</p>
+          <p>Browse more than 220 E-numbers here in seven languages. The <strong>complete Ingred Additive Library</strong>, about 500 additives, is in the app.</p>
           <a class="text-link" href="#download">Get Ingred for the full library</a>
         </div>
         <div class="additive-panel">

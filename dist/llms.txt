@@ -1,0 +1,40 @@
+# Ingred
+
+> Ingred is a food additive scanner app for iPhone and Android by independent developer Natasha Misic. This site, ingred-app.com, is Ingred's official website, with E-number reference pages in seven languages.
+
+## About Ingred
+
+Ingred shows the additives in food. You scan a product barcode, or type an E-number or ingredient name, and Ingred lists every additive with a plain-language rating (considered safe, worth watching, best avoided), what it is used for, whether it is natural or made industrially, and who should take care (children, pregnancy, people watching their blood sugar). It also estimates calories per portion. Product data comes from Open Food Facts; additive ratings are Ingred's summary of published sources such as EFSA and WHO assessments. Ingred gives general information, not medical advice.
+
+Key facts:
+- Platforms: iPhone (App Store) and Android (Google Play).
+- Price: free to download; a one-time in-app purchase (4.99 EUR) unlocks the app. No subscription, no account, no ads.
+- Additive library: about 500 food additives (E-numbers), searchable by code, name or alias.
+- App languages: English, German, French, Spanish, Italian, Croatian, Bosnian, Serbian, Arabic.
+- Privacy: history stays on the phone. Optional AI features send only the photo or product data, after the user agrees.
+
+- [Ingred website](https://ingred-app.com/): what the app does and screenshots
+- [Ingred on the App Store](https://apps.apple.com/app/id6843603847)
+- [Ingred on Google Play](https://play.google.com/store/apps/details?id=com.natasam.ingred)
+- [E322 lecithins](https://ingred-app.com/e-numbers/e322/), [E330 citric acid](https://ingred-app.com/e-numbers/e330/), [E621 MSG](https://ingred-app.com/e-numbers/e621/): in-depth guides with sources
+- [All E-numbers explained](https://ingred-app.com/e-numbers/): one page per additive with function, origin, Ingred's rating and who should take care
+- [E-numbers to avoid](https://ingred-app.com/e-numbers-to-avoid/): additives Ingred rates as best avoided
+- [E-numbers and children](https://ingred-app.com/e-numbers-children/)
+- [E-numbers in pregnancy](https://ingred-app.com/e-numbers-pregnancy/)
+- [E-numbers and diabetes](https://ingred-app.com/e-numbers-diabetes/)
+- [Natural E-numbers](https://ingred-app.com/natural-e-numbers/)
+- [Generally safe E-numbers](https://ingred-app.com/safe-e-numbers/)
+- [Ingred privacy policy](https://ingred-app.com/privacy/)
+
+## E-number pages in other languages
+
+- [Deutsch: E-Nummern](https://ingred-app.com/de/e-nummern/)
+- [Français: numéros E](https://ingred-app.com/fr/numeros-e/)
+- [Español: aditivos E](https://ingred-app.com/es/aditivos-e/)
+- [Italiano: additivi E](https://ingred-app.com/it/additivi-e/)
+- [Hrvatski: E-brojevi](https://ingred-app.com/hr/e-brojevi/)
+- [Srpski: E-brojevi](https://ingred-app.com/sr/e-brojevi/)
+
+## Optional
+
+- [Other apps by Natasha Misic: Talas Balkan Radio](https://talas-balkanmusic.eu/), [Driveser](https://driveser.eu/), [Whispa](https://whispa-app.com/)
