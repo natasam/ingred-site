@@ -71,7 +71,16 @@ function document({ path, title, description, body }) {
       <img src="/assets/ingred-icon.png" width="64" height="64" alt="">
       <span><strong>Ingred</strong><small>Food Additive Scanner</small></span>
     </a>
-    <nav aria-label="Main"><a href="${libraryPath}">Additive Library</a><a href="/#download">Get Ingred</a></nav>
+    <nav aria-label="Main"><a href="${libraryPath}">Additive Library</a><a href="/#download">Get Ingred</a>
+      <details class="apps-menu">
+        <summary>Explore more apps</summary>
+        <ul class="app-options" role="list">
+          <li><a href="https://talas-balkanmusic.eu/">Talas Balkan Radio</a></li>
+          <li><a href="https://driveser.eu/">Driveser</a></li>
+          <li><a href="https://whispa-app.com/">Whispa</a></li>
+        </ul>
+      </details>
+    </nav>
   </header>
   <main class="guide wrap" id="main">
     ${body}
@@ -168,6 +177,7 @@ const germanPage = document({
   .replace('aria-label="Main"', 'aria-label="Hauptnavigation"')
   .replace('>Additive Library<', '>Zusatzstoffbibliothek (Englisch)<')
   .replace('>Get Ingred<', '>Ingred herunterladen<')
+  .replace('>Explore more apps<', '>Weitere Apps<')
   .replace('Find out what’s on your food label', 'Verstehe die Zutaten auf deinem Etikett')
   .replace('Scan a barcode to see the additives in a product, or look up any E-number in the free in-app library.', 'Scanne einen Barcode oder suche eine E-Nummer in der kostenlosen Zusatzstoffbibliothek der App.')
   .replace('Download Ingred', 'Ingred herunterladen')
