@@ -17,6 +17,10 @@ Key facts:
 - [Ingred on the App Store](https://apps.apple.com/app/id6843603847)
 - [Ingred on Google Play](https://play.google.com/store/apps/details?id=com.natasam.ingred)
 - [E322 lecithins](https://ingred-app.com/e-numbers/e322/), [E330 citric acid](https://ingred-app.com/e-numbers/e330/), [E621 MSG](https://ingred-app.com/e-numbers/e621/): in-depth guides with sources
+- [Guide: E-numbers to avoid, and what the evidence says](https://ingred-app.com/guides/e-numbers-to-avoid/): the 10 additives Ingred rates best avoided, with EFSA, IARC and FDA positions and sources
+- [Guide: What are E-numbers?](https://ingred-app.com/guides/what-are-e-numbers/): how EU approval, ADIs, number ranges and labelling work
+- [Guide: Nitrite in ham and sausages (E249-E252)](https://ingred-app.com/guides/nitrite-in-cured-meat/): why it is used, the nitrosamine concern, 2025 EU limits, how to eat less
+- [German guides (Ratgeber)](https://ingred-app.com/de/ratgeber/): the same three guides in German
 - [All E-numbers explained](https://ingred-app.com/e-numbers/): one page per additive with function, origin, Ingred's rating and who should take care
 - [E-numbers to avoid](https://ingred-app.com/e-numbers-to-avoid/): additives Ingred rates as best avoided
 - [E-numbers and children](https://ingred-app.com/e-numbers-children/)
