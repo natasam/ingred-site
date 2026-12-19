@@ -8,3 +8,7 @@ The website at https://ingred-app.com/, published with GitHub Pages.
 - The E-number library (every other additive page in 7 languages, the language hubs, the theme pages and `sitemap.xml`) is built from the app's own data by `scripts/website/build_ingred_app.py` in the Ingred app repo: `python3 scripts/website/build_ingred_app.py ../ingred-site`.
 - `dist/llms.txt` is a plain summary of Ingred for AI assistants; keep its facts (price, platforms) current.
 - `dist/CNAME` holds the domain; keep it.
+
+## Guides
+
+Long-form guides (English `/guides/`, German `/de/ratgeber/`) are written in `source/guides-content.mjs` and built with `node source/build-guides.mjs`. Run it after the Ingred app repo's `build_ingred_app.py`, because that rewrites `sitemap.xml` and the theme pages; the guide script adds its pages to the sitemap and links `/e-numbers-to-avoid/` to its guide. Check facts against the linked sources and update `reviewed` when content changes.
