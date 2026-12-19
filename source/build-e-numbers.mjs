@@ -86,7 +86,7 @@ function document({ path, title, description, body }) {
     ${body}
     <section class="guide-download" aria-labelledby="scan-label">
       <h2 id="scan-label">Find out what’s on your food label</h2>
-      <p>Scan a barcode to see the additives in a product, or look up any E-number in the free in-app library.</p>
+      <p>Scan a barcode to see the additives in a product, or look up any E-number in the app’s additive library.</p>
       <div class="stores" aria-label="Download Ingred">
         <a class="store" href="https://apps.apple.com/app/apple-store/id6843603847?pt=126501565&amp;ct=ingred-enumbers-website&amp;mt=8"><small>Download on the</small>App Store</a>
         <a class="store" href="https://play.google.com/store/apps/details?id=com.natasam.ingred"><small>Get it on</small>Google Play</a>
@@ -107,19 +107,6 @@ async function writePage(path, html) {
   await mkdir(directory, { recursive: true });
   await writeFile(join(directory, 'index.html'), html);
 }
-
-await writePage(libraryPath, document({
-  path: libraryPath,
-  title: 'E-number lookup and food additive guides',
-  description: 'Look up common food additives by E-number, including E322 lecithins, E330 citric acid, and E621 MSG. See what they do and how they appear on labels.',
-  body: `<h1>E-number lookup</h1>
-    <p class="guide-intro">An E-number identifies a food additive. These guides explain what common additives do, where you might see them, and what to look for on a food label.</p>
-    <p lang="de"><a href="/de/e-nummern/">E-Nummern auf Deutsch nachschlagen</a></p>
-    <ul class="guide-list">
-      ${additives.map((additive) => `<li>${guideLink(additive)}<small>${additive.purpose}</small></li>`).join('\n      ')}
-    </ul>
-    <p class="guide-source"><a href="${foodStandards}">Food Standards Agency list of E-numbers</a></p>`,
-}));
 
 for (const additive of additives) {
   const { code, name, purpose, description, use, label, source, sourceName } = additive;
@@ -146,54 +133,5 @@ for (const additive of additives) {
   }));
 }
 
-const germanPath = '/de/e-nummern/';
-const germanPage = document({
-  path: germanPath,
-  title: 'E-Nummern nachschlagen: Zusatzstoffe einfach erklärt',
-  description: 'Was bedeuten E322, E330 und E621? Schlag E-Nummern nach, verstehe ihre Funktion auf dem Etikett und entdecke die kostenlose Ingred-Zusatzstoffbibliothek.',
-  body: `<h1>E-Nummern nachschlagen</h1>
-    <p class="guide-intro">Eine E-Nummer bezeichnet einen Lebensmittelzusatzstoff. Sie sagt dir, welcher Stoff gemeint ist. Hier findest du drei häufige Beispiele und ihre Funktion.</p>
-    <h2>Was bedeutet die Nummer auf dem Etikett?</h2>
-    <p>Zusatzstoffe können zum Beispiel die Konsistenz beeinflussen oder den Geschmack verändern. In der Zutatenliste findest du die Funktion und den Namen oder die E-Nummer des Stoffs. Die E-Nummer allein ist keine Bewertung des gesamten Produkts.</p>
-    <ul class="guide-list">
-      <li><a href="/e-numbers/e322/"><strong>E322: Lecithine</strong></a><small>Emulgatoren: helfen dabei, Zutaten wie Öl und Wasser gemischt zu halten. Ausführlicher Ratgeber auf Englisch.</small></li>
-      <li><a href="/e-numbers/e330/"><strong>E330: Citronensäure</strong></a><small>Säuerungsmittel: beeinflusst den Säuregrad und kann einen säuerlichen Geschmack geben. Ausführlicher Ratgeber auf Englisch.</small></li>
-      <li><a href="/e-numbers/e621/"><strong>E621: Mononatriumglutamat</strong></a><small>Geschmacksverstärker: hebt den herzhaften Umami-Geschmack hervor. Auch als MSG bekannt. Ausführlicher Ratgeber auf Englisch.</small></li>
-    </ul>
-    <h2>So nutzt du die Information beim Einkauf</h2>
-    <p>Lies die vollständige Zutatenliste und die Allergenhinweise auf der Verpackung. Bei Lecithinen sagt die Nummer allein zum Beispiel nicht, aus welcher Quelle der Stoff stammt. Vergleiche bei zwei Produkten auch Portionsgrößen und Nährwertangaben.</p>
-    <h2>In Ingred weitersuchen</h2>
-    <p>Gib in der App eine E-Nummer oder den Namen eines Zusatzstoffs ein. Du kannst auch einen Produktbarcode scannen. Die Suche und die Zusatzstoffbibliothek sind kostenlos; für weitere Produktchecks gibt es einen einmaligen Kauf ohne Abo. Die verfügbaren Gratischecks siehst du in deiner App.</p>
-    <p>Produktdaten können unvollständig oder veraltet sein. Maßgeblich für das konkrete Produkt ist das aktuelle Etikett. Ingred bietet allgemeine Informationen und ersetzt keine medizinische Beratung.</p>
-    <h2>Quellen und weitere Informationen</h2>
-    <ul>
-      <li><a href="https://www.efsa.europa.eu/de/topics/topic/food-additives">EFSA: Lebensmittelzusatzstoffe und ihre Kennzeichnung</a></li>
-      <li><a href="https://www.food.gov.uk/business-guidance/approved-additives-and-e-numbers">Food Standards Agency: Zusatzstoffe und E-Nummern (Englisch)</a></li>
-      <li><a href="/e-numbers/">Alle bisherigen Ingred-Ratgeber auf Englisch</a></li>
-    </ul>`,
-}).replace('<html lang="en">', '<html lang="de">')
-  .replace('Skip to content', 'Zum Inhalt')
-  .replace('Ingred home', 'Ingred Startseite')
-  .replace('aria-label="Main"', 'aria-label="Hauptnavigation"')
-  .replace('>Additive Library<', '>Zusatzstoffbibliothek (Englisch)<')
-  .replace('>Get Ingred<', '>Ingred herunterladen<')
-  .replace('>Explore more apps<', '>Weitere Apps<')
-  .replace('Find out what’s on your food label', 'Verstehe die Zutaten auf deinem Etikett')
-  .replace('Scan a barcode to see the additives in a product, or look up any E-number in the free in-app library.', 'Scanne einen Barcode oder suche eine E-Nummer in der kostenlosen Zusatzstoffbibliothek der App.')
-  .replace('Download Ingred', 'Ingred herunterladen')
-  .replace('Download on the', 'Laden im')
-  .replace('Get it on', 'Jetzt bei')
-  .replace('aria-label="Footer"', 'aria-label="Fußnavigation"')
-  .replace('>E-number guides<', '>Ratgeber auf Englisch<')
-  .replace('>Privacy<', '>Datenschutz<')
-  .replace('https://play.google.com/store/apps/details?id=com.natasam.ingred', 'https://play.google.com/store/apps/details?id=com.natasam.ingred&amp;hl=de&amp;utm_source=website&amp;utm_medium=organic&amp;utm_campaign=ingred_enumber_lookup_de');
-await writePage(germanPath, germanPage);
-
-const sitemap = ['/', '/privacy/', germanPath, libraryPath, ...additives.map(detailPath)]
-  .map((path) => `  <url><loc>${origin}${path}</loc></url>`)
-  .join('\n');
-await writeFile(join(dist, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${sitemap}
-</urlset>
-`);
+// The E-number library hubs (/e-numbers/, /de/e-nummern/, ...), every other additive page, the theme pages and
+// sitemap.xml are written by scripts/website/build_ingred_app.py in the Ingred app repo, from the app's own data.
