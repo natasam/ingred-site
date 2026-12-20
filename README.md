@@ -12,3 +12,7 @@ The website at https://ingred-app.com/, published with GitHub Pages.
 ## Guides
 
 Long-form guides (English `/guides/`, German `/de/ratgeber/`) are written in `source/guides-content.mjs` and built with `node source/build-guides.mjs`. Run it after the Ingred app repo's `build_ingred_app.py`, because that rewrites `sitemap.xml` and the theme pages; the guide script adds its pages to the sitemap and links `/e-numbers-to-avoid/` to its guide. Check facts against the linked sources and update `reviewed` when content changes.
+
+## IndexNow
+
+`dist/94790df4f1427d9621c9fcfc3d30273f.txt` is the IndexNow key (Bing and other search engines). After adding pages, submit the sitemap URLs: POST to https://api.indexnow.org/indexnow with host, key and urlList. Keep the key file.
