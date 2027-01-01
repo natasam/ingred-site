@@ -4,7 +4,7 @@
 
 ## About Ingred
 
-Ingred shows the additives in food. You scan a product barcode, or type an E-number or ingredient name, and Ingred lists every additive with a plain-language rating (considered safe, worth watching, best avoided), what it is used for, whether it is natural or made industrially, and who should take care (children, pregnancy, people watching their blood sugar). It also estimates calories per portion. Product data comes from Open Food Facts; additive ratings are Ingred's summary of published sources such as EFSA and WHO assessments. Ingred gives general information, not medical advice.
+Ingred shows the additives in food. You scan a product barcode, or type an E-number or ingredient name, and Ingred lists every additive with a plain-language rating (considered safe, worth watching, best avoided, not rated), what it is and what it is used for. It also estimates calories per portion. Product data comes from Open Food Facts; ratings follow the EU list of approved food additives and published decisions of food authorities such as EFSA and the US FDA, and every health statement links to its source. Ingred gives general information, not medical advice.
 
 Key facts:
 - Platforms: iPhone (App Store) and Android (Google Play).
@@ -17,15 +17,14 @@ Key facts:
 - [Ingred on the App Store](https://apps.apple.com/app/id6843603847)
 - [Ingred on Google Play](https://play.google.com/store/apps/details?id=com.natasam.ingred)
 - [E322 lecithins](https://ingred-app.com/e-numbers/e322/), [E330 citric acid](https://ingred-app.com/e-numbers/e330/), [E621 MSG](https://ingred-app.com/e-numbers/e621/): in-depth guides with sources
-- [Guide: E-numbers to avoid, and what the evidence says](https://ingred-app.com/guides/e-numbers-to-avoid/): the 10 additives Ingred rates best avoided, with EFSA, IARC and FDA positions and sources
+- [Guide: E-numbers to avoid, and what the evidence says](https://ingred-app.com/guides/e-numbers-to-avoid/): 10 additives people often ask about, with EFSA, IARC and FDA positions and sources
 - [Guide: What are E-numbers?](https://ingred-app.com/guides/what-are-e-numbers/): how EU approval, ADIs, number ranges and labelling work
 - [Guide: Nitrite in ham and sausages (E249-E252)](https://ingred-app.com/guides/nitrite-in-cured-meat/): why it is used, the nitrosamine concern, 2025 EU limits, how to eat less
 - [German guides (Ratgeber)](https://ingred-app.com/de/ratgeber/): the same three guides in German
-- [All E-numbers explained](https://ingred-app.com/e-numbers/): one page per additive with function, origin, Ingred's rating and who should take care
-- [E-numbers to avoid](https://ingred-app.com/e-numbers-to-avoid/): additives Ingred rates as best avoided
-- [E-numbers and children](https://ingred-app.com/e-numbers-children/)
-- [E-numbers in pregnancy](https://ingred-app.com/e-numbers-pregnancy/)
-- [E-numbers and diabetes](https://ingred-app.com/e-numbers-diabetes/)
+- [All E-numbers explained](https://ingred-app.com/e-numbers/): one page per additive with what it is, what it is used for, Ingred's rating and its sources
+- [E-numbers to avoid](https://ingred-app.com/e-numbers-to-avoid/): additives a food authority has banned, withdrawn or advised against
+- [E-numbers and children](https://ingred-app.com/e-numbers-children/): official warnings and concerns
+- [Additives in pregnancy](https://ingred-app.com/e-numbers-pregnancy/): what official sources say
 - [Natural E-numbers](https://ingred-app.com/natural-e-numbers/)
 - [Generally safe E-numbers](https://ingred-app.com/safe-e-numbers/)
 - [Ingred privacy policy](https://ingred-app.com/privacy/)
