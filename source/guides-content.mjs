@@ -29,15 +29,15 @@ export const guides = [
     key: 'avoid',
     en: {
       slug: 'e-numbers-to-avoid',
-      title: 'E-numbers to avoid: 10 additives and what the evidence says',
-      description: 'The 10 additives Ingred rates “best avoided”, where you’ll find them and what EFSA, the WHO cancer agency and the US FDA have said about each one.',
+      title: 'E-numbers to avoid? 10 additives and what the evidence says',
+      description: '10 additives people ask about most, where you’ll find them and what EFSA, the WHO cancer agency and the US FDA have said about each one.',
       kicker: 'Guide',
       h1: 'E-numbers to avoid',
       sub: '10 additives and what the evidence says',
-      intro: 'Most E-numbers are well studied and considered safe in the amounts people normally eat. A small group is different: regulators have restricted them, removed them or are still looking at them. Ingred marks ten of these as “best avoided”. This guide explains what each one is, where you’re likely to see it and why it’s on the list.',
+      intro: 'Most E-numbers are well studied and considered safe in the amounts people normally eat. A small group is different: regulators have restricted them, removed them or are still looking at them. This guide covers ten of them: what each one is, where you’re likely to see it and what the authorities say.',
       body: (l) => `
-      <h2>What “best avoided” means</h2>
-      <p>Ingred’s ratings summarise published assessments from bodies such as the European Food Safety Authority (EFSA), the WHO’s International Agency for Research on Cancer (IARC) and national food agencies. “Best avoided” does not mean a food is dangerous or illegal. Most of the additives below are still allowed in the EU within set limits. It means that where an easy alternative exists, choosing it costs you nothing.</p>
+      <h2>How Ingred rates them</h2>
+      <p>Ingred’s ratings follow official decisions. “Best avoided” is only for additives that a food authority has banned, withdrawn or advised against. On this page that is titanium dioxide (E171). “Worth watching” means the EU allows the additive, but there is a published concern or warning. That applies to eight of the others. BHA (E320) is rated “considered safe”, because EFSA found typical intakes below the acceptable amount. The <a href="/e-numbers-to-avoid/">full list of banned and withdrawn E-numbers</a> names the authority behind each one.</p>
 
       <h2>Colours</h2>
       <h3>${code('E123', l)} Amaranth</h3>
@@ -51,13 +51,13 @@ export const guides = [
       <h3>${code('E249', l)} and ${code('E250', l)} Potassium and sodium nitrite</h3>
       <p>Nitrites keep ham, bacon and sausages pink and protect against the bacteria that cause botulism. The concern is that nitrite can form nitrosamines, some of which raise cancer risk, especially when cured meat is fried at high heat. IARC classes processed meat as carcinogenic to humans (bowel cancer). EFSA concluded in 2017 that nitrites added at permitted levels are safe, but that total intake from all sources can be too high for some children. The EU lowered the maximum amounts allowed in meat; the new limits apply from 9 October 2025. Our <a href="${l === 'de' ? '/de/ratgeber/nitritpoekelsalz-e250/' : '/guides/nitrite-in-cured-meat/'}">nitrite guide</a> goes into more detail.</p>
       <h3>${code('E251', l)} and ${code('E252', l)} Sodium and potassium nitrate</h3>
-      <p>Nitrates are used in some cured meats and cheeses and are slowly turned into nitrite. Most of the nitrate people eat actually comes from vegetables, which is not a reason to eat fewer vegetables. Ingred flags the additive because of its role in cured meat.</p>
+      <p>Nitrates are used in some cured meats and cheeses and are slowly turned into nitrite. Most of the nitrate people eat actually comes from vegetables, which is not a reason to eat fewer vegetables. Ingred rates the additive “worth watching” because of EFSA’s 2017 assessment.</p>
 
       <h2>Antioxidants</h2>
       <h3>${code('E320', l)} BHA</h3>
       <p>Butylated hydroxyanisole keeps fats from going rancid in some snacks, chewing gum and fats for frying. IARC lists it as possibly carcinogenic to humans, based on stomach tumours in rodents. EFSA set an ADI of 1 mg per kg of body weight in 2011 and found typical intakes below it.</p>
       <h3>${code('E321', l)} BHT</h3>
-      <p>Butylated hydroxytoluene is a related antioxidant used in fats, oils and chewing gum. The evidence is mixed. EFSA set an ADI of 0.25 mg per kg in 2012 and found that adults stay below it, but children who eat a lot of foods containing it can exceed it in some countries. Ingred includes it here as a cautious choice.</p>
+      <p>Butylated hydroxytoluene is a related antioxidant used in fats, oils and chewing gum. The evidence is mixed. EFSA set an ADI of 0.25 mg per kg in 2012 and found that adults stay below it, but children who eat a lot of foods containing it can exceed it in some countries.</p>
 
       <h2>Sweeteners</h2>
       <h3>${code('E952', l)} Cyclamate</h3>
@@ -87,15 +87,15 @@ export const guides = [
     },
     de: {
       slug: 'e-nummern-meiden',
-      title: 'Welche E-Nummern meiden? 10 Zusatzstoffe und was die Forschung sagt',
-      description: 'Die 10 Zusatzstoffe, die Ingred mit „besser meiden“ bewertet: wo sie vorkommen und was EFSA, die Krebsforschungsagentur der WHO und die US-Behörde FDA dazu sagen.',
+      title: 'Welche E-Nummern meiden? 10 Zusatzstoffe und was die Behörden sagen',
+      description: '10 Zusatzstoffe, nach denen oft gefragt wird: wo sie vorkommen und was EFSA, die Krebsforschungsagentur der WHO und die US-Behörde FDA dazu sagen.',
       kicker: 'Ratgeber',
       h1: 'Welche E-Nummern meiden?',
-      sub: '10 Zusatzstoffe und was die Forschung sagt',
-      intro: 'Die meisten E-Nummern sind gut untersucht und gelten in üblichen Mengen als unbedenklich. Eine kleine Gruppe ist anders: Behörden haben sie eingeschränkt, verboten oder prüfen sie noch. Ingred bewertet zehn davon mit „besser meiden“. Hier steht, was jeder Stoff ist, wo er dir begegnet und warum er auf der Liste ist.',
+      sub: '10 Zusatzstoffe und was die Behörden sagen',
+      intro: 'Die meisten E-Nummern sind gut untersucht und gelten in üblichen Mengen als unbedenklich. Eine kleine Gruppe ist anders: Behörden haben sie eingeschränkt, verboten oder prüfen sie noch. Hier geht es um zehn davon: was jeder Stoff ist, wo er dir begegnet und was die Behörden dazu sagen.',
       body: (l) => `
-      <h2>Was „besser meiden“ bedeutet</h2>
-      <p>Die Bewertungen in Ingred fassen veröffentlichte Einschätzungen zusammen, etwa von der Europäischen Behörde für Lebensmittelsicherheit (EFSA), der Internationalen Agentur für Krebsforschung der WHO (IARC) und nationalen Behörden wie dem Bundesinstitut für Risikobewertung (BfR). „Besser meiden“ heißt nicht, dass ein Lebensmittel gefährlich oder verboten ist. Die meisten Stoffe unten sind in der EU mit Höchstmengen erlaubt. Es heißt: Wenn es eine einfache Alternative gibt, verlierst du nichts, wenn du sie wählst.</p>
+      <h2>So bewertet Ingred sie</h2>
+      <p>Die Bewertungen in Ingred folgen offiziellen Entscheidungen. „Am besten meiden“ steht nur bei Stoffen, die eine Lebensmittelbehörde verboten oder zurückgezogen hat oder von denen sie abrät. Auf dieser Seite ist das Titandioxid (E171). „Im Blick behalten“ heißt: Der Stoff ist in der EU erlaubt, aber es gibt ein veröffentlichtes Bedenken oder einen Warnhinweis. Das gilt für acht der anderen. BHA (E320) ist „als sicher eingestuft“, weil die EFSA übliche Aufnahmen unter der erlaubten Menge fand. Die <a href="/e-numbers-to-avoid/">vollständige Liste verbotener und zurückgezogener E-Nummern</a> (englisch) nennt zu jedem Stoff die Behörde.</p>
 
       <h2>Farbstoffe</h2>
       <h3>${code('E123', l)} Amaranth</h3>
@@ -109,13 +109,13 @@ export const guides = [
       <h3>${code('E249', l)} und ${code('E250', l)} Kalium- und Natriumnitrit</h3>
       <p>Nitrit hält Schinken, Speck und Würstchen rosa und schützt vor den Bakterien, die Botulismus auslösen. Die Sorge: Aus Nitrit können Nitrosamine entstehen, von denen einige das Krebsrisiko erhöhen, besonders wenn Gepökeltes stark erhitzt wird. Die IARC stuft verarbeitetes Fleisch als krebserregend für den Menschen ein (Darmkrebs). Die EFSA kam 2017 zu dem Schluss, dass Nitrit in den erlaubten Mengen sicher ist, die Gesamtaufnahme aus allen Quellen bei manchen Kindern aber zu hoch sein kann. Die EU hat die Höchstmengen für Fleisch gesenkt; die neuen Grenzwerte gelten seit 9. Oktober 2025. Mehr dazu im <a href="/de/ratgeber/nitritpoekelsalz-e250/">Ratgeber zu Nitritpökelsalz</a>.</p>
       <h3>${code('E251', l)} und ${code('E252', l)} Natrium- und Kaliumnitrat</h3>
-      <p>Nitrat steckt in manchen Rohpökelwaren und Käsesorten und wird langsam zu Nitrit umgewandelt. Das meiste Nitrat, das wir essen, stammt übrigens aus Gemüse, und das ist kein Grund, weniger Gemüse zu essen. Ingred markiert den Zusatzstoff wegen seiner Rolle in Wurst und Schinken.</p>
+      <p>Nitrat steckt in manchen Rohpökelwaren und Käsesorten und wird langsam zu Nitrit umgewandelt. Das meiste Nitrat, das wir essen, stammt übrigens aus Gemüse, und das ist kein Grund, weniger Gemüse zu essen. Ingred bewertet den Zusatzstoff wegen der EFSA-Einschätzung von 2017 mit „im Blick behalten“.</p>
 
       <h2>Antioxidationsmittel</h2>
       <h3>${code('E320', l)} BHA</h3>
       <p>Butylhydroxyanisol verhindert, dass Fett ranzig wird, etwa in manchen Snacks, Kaugummis und Frittierfetten. Die IARC stuft es als möglicherweise krebserregend ein, gestützt auf Magentumore bei Nagetieren. Die EFSA legte 2011 einen ADI von 1 mg pro kg Körpergewicht fest und fand übliche Aufnahmen darunter.</p>
       <h3>${code('E321', l)} BHT</h3>
-      <p>Butylhydroxytoluol ist ein verwandtes Antioxidationsmittel in Fetten, Ölen und Kaugummi. Die Studienlage ist gemischt. Die EFSA legte 2012 einen ADI von 0,25 mg pro kg fest: Erwachsene bleiben darunter, Kinder mit hohem Verzehr können ihn in einigen Ländern überschreiten. Ingred führt BHT hier aus Vorsicht auf.</p>
+      <p>Butylhydroxytoluol ist ein verwandtes Antioxidationsmittel in Fetten, Ölen und Kaugummi. Die Studienlage ist gemischt. Die EFSA legte 2012 einen ADI von 0,25 mg pro kg fest: Erwachsene bleiben darunter, Kinder mit hohem Verzehr können ihn in einigen Ländern überschreiten.</p>
 
       <h2>Süßungsmittel</h2>
       <h3>${code('E952', l)} Cyclamat</h3>
@@ -180,7 +180,7 @@ export const guides = [
       <p>Outside the EU, labels often use the name only. Many countries use the international INS numbering, which matches E-numbers without the “E”. In the US, additives are listed by name.</p>
 
       <h2>Which ones are worth watching?</h2>
-      <p>Most E-numbers are considered safe at normal intakes. Ingred rates every additive as “considered safe”, “worth watching” or “best avoided” and explains why. The short list of additives Ingred rates “best avoided” is in our guide <a href="${l === 'de' ? '/de/ratgeber/e-nummern-meiden/' : '/guides/e-numbers-to-avoid/'}">E-numbers to avoid</a>, and every code is explained in the <a href="${l === 'de' ? '/de/e-nummern/' : '/e-numbers/'}">E-number library</a>.</p>`,
+      <p>Most E-numbers are considered safe at normal intakes. Ingred rates additives as “considered safe”, “worth watching” or “best avoided” and explains why. Ten additives that are often discussed are in our guide <a href="${l === 'de' ? '/de/ratgeber/e-nummern-meiden/' : '/guides/e-numbers-to-avoid/'}">E-numbers to avoid</a>, and every code is explained in the <a href="${l === 'de' ? '/de/e-nummern/' : '/e-numbers/'}">E-number library</a>.</p>`,
       faq: [
         ['What does the E in E-number stand for?', 'Europe. An E-number means the additive is authorised for use in food in the European Union.'],
         ['Does “no E-numbers” on a label mean no additives?', 'No. A manufacturer can write the additive’s full name instead of its number, for example “citric acid” instead of E330. It is the same substance.'],
@@ -227,7 +227,7 @@ export const guides = [
       <p>Außerhalb der EU steht oft nur der Name. Viele Länder nutzen die internationalen INS-Nummern, die den E-Nummern ohne „E“ entsprechen. In den USA werden Zusatzstoffe mit Namen angegeben.</p>
 
       <h2>Auf welche lohnt es sich zu achten?</h2>
-      <p>Die meisten E-Nummern gelten in üblichen Mengen als unbedenklich. Ingred bewertet jeden Zusatzstoff mit „unbedenklich“, „im Blick behalten“ oder „besser meiden“ und erklärt, warum. Die kurze Liste der Stoffe, die Ingred mit „besser meiden“ bewertet, steht im Ratgeber <a href="/de/ratgeber/e-nummern-meiden/">Welche E-Nummern meiden?</a>, und jede Nummer ist in der <a href="/de/e-nummern/">E-Nummern-Liste</a> erklärt.</p>`,
+      <p>Die meisten E-Nummern gelten in üblichen Mengen als unbedenklich. Ingred bewertet Zusatzstoffe mit „als sicher eingestuft“, „im Blick behalten“ oder „am besten meiden“ und erklärt, warum. Zehn oft diskutierte Stoffe stehen im Ratgeber <a href="/de/ratgeber/e-nummern-meiden/">Welche E-Nummern meiden?</a>, und jede Nummer ist in der <a href="/de/e-nummern/">E-Nummern-Liste</a> erklärt.</p>`,
       faq: [
         ['Wofür steht das E in E-Nummer?', 'Für Europa. Eine E-Nummer bedeutet, dass der Zusatzstoff in der Europäischen Union für Lebensmittel zugelassen ist.'],
         ['Heißt „ohne E-Nummern“, dass keine Zusatzstoffe drin sind?', 'Nein. Hersteller dürfen statt der Nummer den vollen Namen schreiben, zum Beispiel „Citronensäure“ statt E330. Es ist derselbe Stoff.'],
@@ -250,7 +250,7 @@ export const guides = [
       kicker: 'Guide',
       h1: 'Nitrite in ham and sausages',
       sub: 'E249–E252: what it does and how to eat less',
-      intro: 'Nitrite and nitrate are the preservatives that make ham pink and salami safe to keep. They are also why so many cured meats show a “best avoided” additive when you scan them in Ingred. Here is what they do, what the concern is and how to cut down without giving up the foods you like.',
+      intro: 'Nitrite and nitrate are the preservatives that make ham pink and salami safe to keep. They are also why so many cured meats show a “worth watching” additive when you scan them in Ingred. Here is what they do, what the concern is and how to cut down without giving up the foods you like.',
       body: (l) => `
       <h2>Why nitrite is added</h2>
       <p>Four additives are involved: potassium nitrite (${code('E249', l)}), sodium nitrite (${code('E250', l)}), sodium nitrate (${code('E251', l)}) and potassium nitrate (${code('E252', l)}). Nitrite protects cured meat against <em>Clostridium botulinum</em>, the bacterium behind botulism. It also gives ham, bacon and sausages their pink colour and cured flavour. Nitrate works more slowly: it is turned into nitrite during curing.</p>
@@ -293,7 +293,7 @@ export const guides = [
       kicker: 'Ratgeber',
       h1: 'Nitritpökelsalz und E250',
       sub: 'Was es in Wurst und Schinken macht und wie du weniger isst',
-      intro: 'Nitrit und Nitrat sind die Konservierungsstoffe, die Schinken rosa und Salami haltbar machen. Sie sind auch der Grund, warum beim Scannen von Wurst und Schinken in Ingred so oft ein Zusatzstoff mit „besser meiden“ auftaucht. Hier steht, was sie tun, was die Sorge ist und wie du weniger davon isst, ohne auf alles zu verzichten.',
+      intro: 'Nitrit und Nitrat sind die Konservierungsstoffe, die Schinken rosa und Salami haltbar machen. Sie sind auch der Grund, warum beim Scannen von Wurst und Schinken in Ingred so oft ein Zusatzstoff mit „im Blick behalten“ auftaucht. Hier steht, was sie tun, was die Sorge ist und wie du weniger davon isst, ohne auf alles zu verzichten.',
       body: (l) => `
       <h2>Warum Nitrit zugesetzt wird</h2>
       <p>Es geht um vier Zusatzstoffe: Kaliumnitrit (${code('E249', l)}), Natriumnitrit (${code('E250', l)}), Natriumnitrat (${code('E251', l)}) und Kaliumnitrat (${code('E252', l)}). Nitrit schützt Gepökeltes vor <em>Clostridium botulinum</em>, dem Bakterium, das Botulismus auslöst. Außerdem sorgt es für die rosa Farbe und den typischen Pökelgeschmack von Schinken, Speck und Würstchen. Nitrat wirkt langsamer: Es wird beim Pökeln zu Nitrit umgewandelt. Nitritpökelsalz ist Kochsalz mit einem kleinen Anteil Natriumnitrit.</p>

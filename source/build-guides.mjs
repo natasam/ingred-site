@@ -25,7 +25,7 @@ const ui = {
     storesLabel: 'Download Ingred', asSmall: 'Download on the', gpSmall: 'Get it on',
     disclaimer: 'This page is general information, not medical advice. Rules differ by country. If you have a medical condition or allergy, ask your doctor or pharmacist.',
     other: 'Deutsch', otherLang: 'de', date: (d) => new Date(d).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }),
-    avoidLink: 'Why these ten? Read the guide: E-numbers to avoid, and what the evidence says',
+    avoidLink: 'Read the guide: ten additives people often ask about, and what the evidence says',
   },
   de: {
     hub: '/de/ratgeber/', hubName: 'Ratgeber', hubTitle: 'Ratgeber zu Zusatzstoffen und E-Nummern',
